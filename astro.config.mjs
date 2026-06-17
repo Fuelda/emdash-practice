@@ -16,6 +16,8 @@ export default defineConfig({
 		emdash({
 			database: d1({ binding: "DB", session: "auto" }),
 			storage: r2({ binding: "MEDIA" }),
+			marketplace: "https://marketplace.emdashcms.com",
+			sandboxRunner: "@emdash-cms/cloudflare/sandbox",
 		}),
 	],
 	fonts: [
